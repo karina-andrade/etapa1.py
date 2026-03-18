@@ -1,0 +1,9 @@
+nome = "Karina Andrade"
+idade = 36
+cidade = "Rio de Janeiro"
+linguagem = "Python"
+
+print("Meu nome é", nome)
+print("Tenho", idade, "anos")
+print("Moro em", cidade)
+print("Estou aprendendo", linguagem)
